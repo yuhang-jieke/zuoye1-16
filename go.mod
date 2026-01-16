@@ -1,4 +1,4 @@
-module zuoye1-16
+module github.com/yuhang-jieke/zuoye1-16
 
 go 1.25.1
 
